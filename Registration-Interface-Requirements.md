@@ -2,7 +2,7 @@ Welcome to registration interface requirements.
 
 ###  Interface requirements
 This is what registration page should look like.
-![Registration Page](wiki/images/IMG_20160422_151427.jpg)
+![Registration Page](images/IMG_20160422_151427.jpg)
 
 
 ![Student Page](wiki/images/IMG_20160422_151440.jpg)
