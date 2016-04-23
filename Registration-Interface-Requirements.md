@@ -1,12 +1,13 @@
 Welcome to registration interface requirements.
 
-###  Interface requirements
-This is what registration page should look like.
+##  Interface requirements
+### Requirements for registration page.
 ![Registration Page](images/IMG_20160422_151427.jpg)
-
-
+### Requirements for student's page 
 ![Student Page](images/IMG_20160422_151440.jpg)
+### 
 ![Student Page Details](images/IMG_20160422_151453.jpg)
+### Requirement for Faculty Page
 ![Faculty Page](images/IMG_20160422_151501.jpg)
 ![Advisor Role](images/IMG_20160422_151518.jpg)
 ![Instructor Role](images/IMG_20160422_152258.jpg)
