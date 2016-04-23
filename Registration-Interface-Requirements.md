@@ -2,9 +2,10 @@
 
 Welcome to the course-registration-app wiki!
 
-This is the classic course registration form used by IISc:
+This is what registration page should look like.
+![Registration Page](wiki/images/IMG_20160422_151427.jpg)
 
-![IISc course registration form](wiki/images/IMG_20160422_151427.jpg)
+
 ![IISc course registration form](wiki/images/IMG_20160422_151440.jpg)
 ![IISc course registration form](wiki/images/IMG_20160422_151453.jpg)
 ![IISc course registration form](wiki/images/IMG_20160422_151501.jpg)
