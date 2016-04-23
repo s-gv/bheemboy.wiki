@@ -9,7 +9,9 @@ Additional details for student's page
 ![Student Page Details](images/IMG_20160422_151453.jpg)
 ### Requirement for Faculty Page
 Advisor/Instructor Roles
+#### Advisor Role
 ![Faculty Page](images/IMG_20160422_151501.jpg)
+#### Instructor Role
 ![Advisor Role](images/IMG_20160422_151518.jpg)
 ![Instructor Role](images/IMG_20160422_152258.jpg)
 ![Details](images/IMG_20160422_152307.jpg)
