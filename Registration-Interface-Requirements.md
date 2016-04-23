@@ -5,9 +5,10 @@ Welcome to registration interface requirements.
 ![Registration Page](images/IMG_20160422_151427.jpg)
 ### Requirements for student's page 
 ![Student Page](images/IMG_20160422_151440.jpg)
-### 
+Additional details for student's page
 ![Student Page Details](images/IMG_20160422_151453.jpg)
 ### Requirement for Faculty Page
+Advisor/Instructor Roles
 ![Faculty Page](images/IMG_20160422_151501.jpg)
 ![Advisor Role](images/IMG_20160422_151518.jpg)
 ![Instructor Role](images/IMG_20160422_152258.jpg)
