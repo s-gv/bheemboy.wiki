@@ -4,7 +4,7 @@ We will to install the following tools:
    * Postgres DB.
 
 
-# Installing django framework in a virtual environment.
+### Installing django framework in a virtual environment.
 1. sudo apt-get update
 2. sudo apt-get install python-pip
 3. sudo apt-get install python3-pip
