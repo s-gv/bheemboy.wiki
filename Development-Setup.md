@@ -14,7 +14,7 @@ We will to install the following tools:
 7. cd ~/courseRegrWebSite
 8. virtualenv courseRegrEnv
 9. source courseRegrEnv/bin/activate
-10. pip install django
+10. pip install django psycopg2
 
 ### Installing, creating and configuring the Postgres DB for the project.
 1. sudo apt-get install python-pip python-dev libpq-dev postgresql postgresql-contrib
