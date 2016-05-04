@@ -4,7 +4,7 @@
 | --- |:-----------------:|:---------- |:--------- |:---------- |
 | 1   | abc@ece.in        | xxxxxxxxxx | MSc       | 10         |
 | 2   | prof@ece.in       | yyyyyyyyyy | Faculty   | -1         |
-| 3   | xyz@ece.in        | yyyyyyyyyy | PhD       | 2          |
+| 3   | xyz@ece.in        | zzzzzzzzzz | PhD       | 2          |
 
 ## Course
 
