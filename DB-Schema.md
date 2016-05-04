@@ -1,9 +1,10 @@
 ## User
 
-| id  | email             | paswd_hash | adviser_id |
-| --- |:-----------------:|:---------- |:---------- |
-| 1   | abc@ece.in        | xxxxxxxxxx | 10         |
-| 2   | xyz@ece.in        | yyyyyyyyyy | 28         |
+| id  | email             | paswd_hash | user_type | adviser_id |
+| --- |:-----------------:|:---------- |:--------- |:---------- |
+| 1   | abc@ece.in        | xxxxxxxxxx | MSc       | 10         |
+| 2   | rajesh@ece.in     | yyyyyyyyyy | Faculty   | -1         |
+| 3   | xyz@ece.in        | yyyyyyyyyy | PhD       | 2          |
 
 ## Course
 
