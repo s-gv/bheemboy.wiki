@@ -21,7 +21,7 @@ We will to install the following tools:
 2. sudo su - postgres
 3. psql
 4. CREATE DATABASE courseRegrAppDB;
-5. CREATE USER admin WITH PASSWORD 'BazzingA!';
+5. CREATE USER admin WITH PASSWORD '<passwd>';
 6. ALTER ROLE admin SET client_encoding TO 'utf8';
 7. ALTER ROLE admin SET default_transaction_isolation TO 'read committed';
 8. ALTER ROLE admin SET timezone TO 'UTC';
